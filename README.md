@@ -10,7 +10,7 @@ Official American Samoa texts, part of [Lexifina global law](https://github.com/
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
 | `constitution/` | Revised Constitution of American Samoa | 1 | Baseline derived from the Government's marked draft dated 6 September 2022; subsequent constitutional proposals are not included |
-| `workmen-compensation-travel-reimbursement/` | Reimbursement Policy for Other Allowable Travel Expenses | 1 | Commission revisions approved 7 December 2022, effective 9 January 2023 |
+| `code/workmen-compensation-travel-reimbursement/` | Reimbursement Policy for Other Allowable Travel Expenses | 1 | Commission revisions approved 7 December 2022, effective 9 January 2023 |
 
 The Constitution text comes from the American Samoa Government's 2022 marked draft. Proposed underlined additions are excluded from the existing baseline. Later referendum approvals and amendment history are not included. This record does not establish that the baseline remains the current Constitution.
 
