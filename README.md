@@ -16,6 +16,6 @@ The Constitution text comes from the American Samoa Government's 2022 marked dra
 
 The Workmen's Compensation Commission's notice dated 28 December 2022 supplies the revised reimbursement rules and explicitly states their effective date. The reimbursement table preserves its combined cells. Earlier rules are not included.
 
-The Code Annotated, other executive orders, regulations and court decisions are not included. Official scanned documents are not transcribed in this record. These records are not official publications.
+Since 2026-11-30 the record also holds code titles (`code/`), administrative rules (`administrative-code/`) and court rules (`court-rules/`); see corpus.json for what is held. Court decisions are in lexifina/united-states-american-samoa-caselaw. Official scanned documents are not transcribed in this record. These records are not official publications.
 
 Sources: [American Samoa Government Constitution draft](https://www.americansamoa.gov/_files/ugd/4bfff9_637c7079564f4812ae2c848e48753e7d.pdf) and [Workmen's Compensation Commission notice](https://www.americansamoa.gov/_files/ugd/4bfff9_1bc87458e18b4a19a6a845ac583b39cd.pdf).
